@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta name="app-version" content="2026-12-03-v61"><meta name="app-semver" content="2.9.1">
+<meta name="app-version" content="2026-12-03-v84"><meta name="app-semver" content="2.9.2">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#080c17">
@@ -6620,13 +6620,13 @@ function importBackup(){
 if('serviceWorker' in navigator && /^https?:/.test(location.protocol)){
  window.addEventListener('load',async()=>{
   try{
-   const reg=await navigator.serviceWorker.register('sw.js?v=83',{updateViaCache:'none'});
+   const reg=await navigator.serviceWorker.register('sw.js?v=84',{updateViaCache:'none'});
    try{await reg.update();}catch(e){}
    let reloaded=false;
    navigator.serviceWorker.addEventListener('controllerchange',()=>{
     if(reloaded)return;reloaded=true;
     try{const p=document.getElementById('practice');if(p&&!p.classList.contains('hidden')){const rk='adhyayan_resume_v1';if(typeof snap==='function')snap();}}catch(e){}
-    const u=new URL(location.href);u.searchParams.set('swv','82');location.replace(u.toString());
+    const u=new URL(location.href);u.searchParams.set('swv','84');location.replace(u.toString());
    });
    document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')reg.update().catch(()=>{});});
   }catch(e){}
@@ -8446,7 +8446,7 @@ function tests(){const v=$('testsView');if(!v||v.classList.contains('hidden')||v
  t.onclick=e=>{const x=e.target.closest('[data-d],[data-s],[data-w],[data-m]');if(!x)return;let b;if(x.dataset.d!=null)b=dC.querySelectorAll('.tc-r button')[+x.dataset.d];else if(x.dataset.s!=null)b=sC.querySelectorAll('.tc-g button')[+x.dataset.s];else if(x.dataset.w)b=wC.querySelector('button');else{b=mC.querySelector('[onclick]')||mC;}if(b)b.click();};
  const a=v.querySelector('h2');(a||v.firstChild).after(t);}
 setInterval(()=>{try{tests();}catch(e){}
- const b=document.querySelector('.brand34');if(b&&!$('bv40')){const s=document.createElement('small');s.id='bv40';s.textContent='Build v81';b.appendChild(s);}
+ const b=document.querySelector('.brand34');if(b&&!$('bv40')){const s=document.createElement('small');s.id='bv40';s.textContent='Build v84';b.appendChild(s);}
  const m=$('msg38'),f=$('owT');if(m&&f&&!document.querySelector('.old38')){const old=f.closest('.st-sec');if(old&&old!==m){const d=document.createElement('details');d.className='old38';d.innerHTML='<summary>📌 Chhota Notice (link ke saath, 300 akshar) ▾</summary>';old.before(d);d.appendChild(old);const an=$('ann38');if(an)m.querySelector('.nu-label').after(an);}}
 },600);
 })();
@@ -9439,7 +9439,7 @@ html[data-theme=light] body #ubn58{background:linear-gradient(135deg,#2f80ff,#4f
 </style>
 <script>
 /* ===== V58: App Update check (Profile mein button + auto) ===== */
-window.APP_BUILD=70;
+window.APP_BUILD=84;
 (function(){
 const $=id=>document.getElementById(id),B=window.APP_BUILD,base=()=>location.href.split('#')[0].split('?')[0];
 async function latest(){if(!/^https?:/.test(location.protocol))return{err:'local'};if(navigator.onLine===false)return{err:'offline'};
@@ -9893,4 +9893,4 @@ window.WR80={open:wrHome,run:function(k,n){const list=setFor(k,n);if(!list.lengt
 
 </body>
 </html>
-<!--APPBUILD:68-->
+<!--APPBUILD:84-->
