@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta name="app-version" content="2026-12-03-v84"><meta name="app-semver" content="2.9.2">
+<meta name="app-version" content="2026-12-04-v85"><meta name="app-semver" content="2.9.3">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#080c17">
@@ -681,6 +681,37 @@ html[data-theme=light] .wr-n button:not(.on){color:#14233f;background:rgba(255,2
 .cjc .hd{justify-content:flex-start!important}.cjc .hd .nm{margin:0!important;text-align:left!important}
 .cjc,.cjm,.cj80tip,.wr-cj,.cj80,.cjvp,.cjm-in{font-family:'Noto Sans Devanagari','Mukta','Hind','Poppins',system-ui,sans-serif}
 .cjm-t,.cjm-msg,#cjmT li,.cjm-w{line-height:1.7}
+</style>
+<style id="perf85">
+/* V85 smooth: blur aur har-frame repaint wali animations hata di (look same, GPU kam) */
+*,*::before,*::after{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+html:not([data-theme=light]) #pnav{background:rgba(8,12,24,.97)!important}
+html[data-theme=light] #pnav{background:rgba(255,255,255,.97)!important}
+.primary::after,.btn-leaderboard::after,#top55::after{left:-60%!important;animation:v85s 5s ease 1.2s 2!important;will-change:transform}
+@keyframes v85s{0%,60%{transform:translateX(0) skewX(-20deg)}100%{transform:translateX(450%) skewX(-20deg)}}
+.bar .fill{animation:none!important}
+@keyframes dpulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.05);opacity:.9}}
+@keyframes v34g{50%{transform:scale(1.03)}}
+@keyframes v32g{50%{transform:scale(1.03)}}
+@keyframes cjbr{0%,100%{transform:scale(1)}50%{transform:scale(1.07)}}
+@keyframes cjtk{0%,100%{transform:scale(1)}50%{transform:scale(1.05)}}
+.cjq:not(.on) i{animation:none!important}
+</style>
+<style id="hist85css">
+#hist85{padding-bottom:90px}
+.h85-t{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:12px 0}
+.h85-t>div{padding:10px 4px;text-align:center;border-radius:14px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12)}
+.h85-t b{display:block;font-size:19px}.h85-t span{display:block;font-size:9px;letter-spacing:.8px;opacity:.7;margin-top:2px}
+.h85-tabs{display:flex;gap:6px;margin:6px 0 12px}.h85-tabs button{flex:1;padding:10px 4px;border-radius:13px;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.06);color:inherit;font-size:13px;margin:0;width:auto}.h85-tabs button.on{background:linear-gradient(135deg,#f6dc95,#cda449);color:#1a1206;font-weight:800;border-color:transparent}
+.h85-f{display:flex;gap:6px;overflow-x:auto;margin:6px 0;padding-bottom:2px}.h85-f button{white-space:nowrap;padding:6px 11px;border-radius:999px;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.06);color:inherit;font-size:12.5px;width:auto;margin:0}.h85-f button.on{background:rgba(120,160,255,.3);border-color:rgba(140,180,255,.7);font-weight:800}
+.h85-d{margin:14px 2px 4px;font-size:12px;font-weight:800;letter-spacing:.8px;opacity:.7}
+.h85-r{display:flex;align-items:center;gap:10px;padding:9px 10px;margin:5px 0;border-radius:14px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1)}.h85-r>i{font-style:normal;font-size:22px}.h85-r>div{flex:1;min-width:0}.h85-r small,.h85-sh small{display:block;opacity:.7;font-size:11.5px}
+.h85-b{white-space:nowrap;padding:4px 9px;border-radius:999px;font-size:12px;font-weight:800;background:rgba(255,255,255,.08)}.h85-b.ok{background:rgba(60,200,120,.2);color:#6ee7a0}.h85-b.bad{background:rgba(255,90,90,.18);color:#ff9a9a}.h85-b.pt{background:rgba(255,200,80,.2);color:#ffd878}
+.h85-s{margin:8px 0;padding:12px;border-radius:16px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12)}.h85-sh{display:flex;justify-content:space-between;align-items:center;gap:8px}.h85-sh b{display:block}
+.h85-sc{display:flex;align-items:center;gap:12px;margin-top:8px;font-size:13px;flex-wrap:wrap}.h85-sc button{margin-left:auto;padding:7px 12px;border-radius:12px;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.08);color:inherit;font-size:12.5px;width:auto}
+.h85-e{text-align:center;padding:26px 14px;border-radius:18px;background:rgba(255,255,255,.04);border:1px dashed rgba(255,255,255,.2);margin:10px 0}.h85-e i{font-style:normal;font-size:40px;display:block}.h85-e b{display:block;font-size:16px;margin:8px 0 4px}.h85-e p{opacity:.75;font-size:13.5px;line-height:1.55;margin:0 0 12px}.h85-n{text-align:center;font-size:12px;opacity:.6;margin:10px 0}
+html[data-theme=light] #hist85 .h85-t>div,html[data-theme=light] #hist85 .h85-r,html[data-theme=light] #hist85 .h85-s,html[data-theme=light] #hist85 .h85-e,html[data-theme=light] #hist85 .h85-tabs button:not(.on),html[data-theme=light] #hist85 .h85-f button:not(.on),html[data-theme=light] #hist85 .h85-sc button{background:rgba(255,255,255,.85);border-color:rgba(20,40,90,.18);color:#14233f}
+html[data-theme=light] #hist85 .h85-b.ok{color:#0a7a3f}html[data-theme=light] #hist85 .h85-b.bad{color:#b42318}html[data-theme=light] #hist85 .h85-b.pt{color:#8a5a00}
 </style>
 </head>
 <body>
@@ -6620,15 +6651,22 @@ function importBackup(){
 if('serviceWorker' in navigator && /^https?:/.test(location.protocol)){
  window.addEventListener('load',async()=>{
   try{
-   const reg=await navigator.serviceWorker.register('sw.js?v=84',{updateViaCache:'none'});
+   const had=!!navigator.serviceWorker.controller;
+   const reg=await navigator.serviceWorker.register('sw.js?v=85',{updateViaCache:'none'});
    try{await reg.update();}catch(e){}
    let reloaded=false;
+   const idle=()=>{try{const p=document.getElementById('practice'),a=document.activeElement;return (!p||p.classList.contains('hidden'))&&!document.querySelector('#tb37,#rv41,#cin55,#wow54,#wel56')&&!(a&&/INPUT|TEXTAREA|SELECT/.test(a.tagName));}catch(e){return false;}};
+   const bar=()=>{if(document.getElementById('ubn85'))return;const b=document.createElement('button');b.id='ubn85';b.textContent='🆕 Naya version taiyar hai · Update karo';b.onclick=()=>{try{location.reload();}catch(e){}};b.style.cssText='position:fixed;left:50%;transform:translateX(-50%);top:calc(10px + env(safe-area-inset-top,0px));z-index:100020;padding:10px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.4);background:linear-gradient(135deg,#2f80ff,#4f46e5);color:#fff;font-weight:800;box-shadow:0 8px 24px rgba(0,0,0,.4);width:auto;margin:0';document.body.appendChild(b);};
+   let applying=false;const apply=()=>{if(applying)return;bar();applying=true;let n=0;const t=setInterval(()=>{if(++n>40){clearInterval(t);applying=false;return;}if(idle()&&n>=3){clearInterval(t);try{if(typeof toast==='function')toast('🔄 Naya version laga raha hoon...');}catch(x){}setTimeout(()=>location.reload(),900);}},1000);};
+   navigator.serviceWorker.addEventListener('message',e=>{if(e.data&&(e.data.type==='ADH_UPDATE'||(e.data.type==='ADH_STATE'&&e.data.update)))apply();});
+   const ask=()=>{try{const c=navigator.serviceWorker.controller;if(c)c.postMessage('CHECK');}catch(e){}};
+   setTimeout(ask,3000);setInterval(()=>{if(document.visibilityState==='visible')ask();},30000);
    navigator.serviceWorker.addEventListener('controllerchange',()=>{
-    if(reloaded)return;reloaded=true;
-    try{const p=document.getElementById('practice');if(p&&!p.classList.contains('hidden')){const rk='adhyayan_resume_v1';if(typeof snap==='function')snap();}}catch(e){}
-    const u=new URL(location.href);u.searchParams.set('swv','84');location.replace(u.toString());
+    if(!had||reloaded)return;
+    if(!idle()){bar();return;}
+    reloaded=true;location.reload();
    });
-   document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')reg.update().catch(()=>{});});
+   document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'){reg.update().catch(()=>{});ask();}});
   }catch(e){}
  });
 }
@@ -8446,7 +8484,7 @@ function tests(){const v=$('testsView');if(!v||v.classList.contains('hidden')||v
  t.onclick=e=>{const x=e.target.closest('[data-d],[data-s],[data-w],[data-m]');if(!x)return;let b;if(x.dataset.d!=null)b=dC.querySelectorAll('.tc-r button')[+x.dataset.d];else if(x.dataset.s!=null)b=sC.querySelectorAll('.tc-g button')[+x.dataset.s];else if(x.dataset.w)b=wC.querySelector('button');else{b=mC.querySelector('[onclick]')||mC;}if(b)b.click();};
  const a=v.querySelector('h2');(a||v.firstChild).after(t);}
 setInterval(()=>{try{tests();}catch(e){}
- const b=document.querySelector('.brand34');if(b&&!$('bv40')){const s=document.createElement('small');s.id='bv40';s.textContent='Build v84';b.appendChild(s);}
+ const b=document.querySelector('.brand34');if(b&&!$('bv40')){const s=document.createElement('small');s.id='bv40';s.textContent='Build v85';b.appendChild(s);}
  const m=$('msg38'),f=$('owT');if(m&&f&&!document.querySelector('.old38')){const old=f.closest('.st-sec');if(old&&old!==m){const d=document.createElement('details');d.className='old38';d.innerHTML='<summary>📌 Chhota Notice (link ke saath, 300 akshar) ▾</summary>';old.before(d);d.appendChild(old);const an=$('ann38');if(an)m.querySelector('.nu-label').after(an);}}
 },600);
 })();
@@ -9439,7 +9477,7 @@ html[data-theme=light] body #ubn58{background:linear-gradient(135deg,#2f80ff,#4f
 </style>
 <script>
 /* ===== V58: App Update check (Profile mein button + auto) ===== */
-window.APP_BUILD=84;
+window.APP_BUILD=85;
 (function(){
 const $=id=>document.getElementById(id),B=window.APP_BUILD,base=()=>location.href.split('#')[0].split('?')[0];
 async function latest(){if(!/^https?:/.test(location.protocol))return{err:'local'};if(navigator.onLine===false)return{err:'offline'};
@@ -9563,7 +9601,7 @@ function tabS(b){const L=stuFilter(),n=S.length,c=f=>S.filter(f).length;
 /* ---------- tab: TESTS ---------- */
 function tabT(b){const sub=SUB.t;b.innerHTML='<div class="o2seg" id="o2sg"><button data-s="t"'+(sub==='t'?' class="on"':'')+'>📝 Tests</button><button data-s="p"'+(sub==='p'?' class="on"':'')+'>📐 Maths Prep</button></div><div id="o2tb"></div>';
  $('o2sg').onclick=e=>{const x=e.target.closest('button');if(!x)return;SUB.t=x.dataset.s;tabT(b);};(sub==='t'?testsA:prepA)($('o2tb'));}
-function testsA(b){const n=S.length,td=todayMD(),did=S.filter(s=>s.tn>0),dd=S.filter(s=>s.tl.some(z=>z.ty==='D'&&z.date===td)),wk=S.filter(s=>s.tl.some(z=>z.ty==='W')),av2=avg(did.map(s=>s.tavg));
+function testsA(b){const n=S.length,td=todayMD(),did=S.filter(s=>s.tn>0),dd=S.filter(s=>s.tl.some(z=>z.ty==='D'&&z.date===td&&!z.part)),wk=S.filter(s=>s.tl.some(z=>z.ty==='W')),av2=avg(did.map(s=>s.tavg));
  const f=SUB.tf||'all';let rows=did.filter(s=>f==='all'||s.tl.some(z=>z.ty===f)).sort((a,b)=>a.ms-b.ms);
  b.innerHTML='<div class="o2t">'+tile(did.length+'/'+n,'TEST DIYA')+tile(dd.length,'AAJ DAILY')+tile(av2==null?'—':av2+'%','AVG SCORE')+tile(wk.length,'WEEKLY DIYA')+'</div>'+
  '<div class="o2chips o2flt" id="o2tf">'+[['all','Sab'],['D','📅 Daily'],['S','🧩 Sectional'],['W','🗓️ Weekly']].map(x=>'<button data-f="'+x[0]+'"'+(f===x[0]?' class="on"':'')+'>'+x[1]+'</button>').join('')+'</div>'+
@@ -9891,6 +9929,60 @@ window.WR80={open:wrHome,run:function(k,n){const list=setFor(k,n);if(!list.lengt
 })();
 </script>
 
+<script>
+/* ===== V85: History (alag section: Sessions / Answers / Writing) ===== */
+(function(){
+const $=id=>document.getElementById(id);
+const E=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const J=(k,d)=>{try{const v=JSON.parse(localStorage.getItem(k));return v==null?d:v;}catch(e){return d;}};
+const HK='adhyayan_practice_history_v1';
+const SUB={maths:['Maths','📐'],science:['Science','🔬'],sst:['SST','🌍'],english:['English','📖']};
+const ST={correct:['✅','Sahi','ok'],partial:['🟡','Aadha','pt'],incorrect:['❌','Galat','bad']};
+let TAB='s',FS='all',FT='all',SHOW=40;
+const tst=m=>{try{toast(m);}catch(e){}};
+const sess=()=>{const a=J('v41rv',[]);return Array.isArray(a)?a:[];};
+const hist=()=>{const a=J(HK,[]);return Array.isArray(a)?a:[];};
+function dayLabel(ts){const d=new Date(ts),t=new Date(),y=new Date(t);y.setDate(t.getDate()-1);const k=x=>x.toDateString();return k(d)===k(t)?'Aaj':k(d)===k(y)?'Kal':d.toLocaleDateString('en-IN',{day:'numeric',month:'short',year:'numeric'});}
+const hm=ts=>new Date(ts).toLocaleTimeString('en-IN',{hour:'numeric',minute:'2-digit'});
+function view(){let v=$('hist85');if(!v){v=document.createElement('div');v.id='hist85';v.className='card hidden';($('dashboard')||document.body).parentNode.appendChild(v);}return v;}
+const _ha=hideAllScreens;hideAllScreens=function(){_ha.apply(this,arguments);const v=$('hist85');if(v)v.classList.add('hidden');};
+function score(S){let tot=0,got=0,ok=0,bad=0,sk=0;(S.items||[]).forEach(x=>{const m=+(x.q&&x.q.m)||1;tot+=m;if(x.st==='ok'){got+=m;ok++;}else if(x.st==='part'){got+=m/2;bad++;}else if(x.st==='bad')bad++;else sk++;});return{tot:tot,got:+got.toFixed(1),pc:tot?Math.round(got/tot*100):0,ok:ok,bad:bad,sk:sk};}
+function empty(ico,t,p,btn,fn){return '<div class="h85-e"><i>'+ico+'</i><b>'+t+'</b><p>'+p+'</p>'+(btn?'<button class="primary" data-go="'+fn+'">'+btn+'</button>':'')+'</div>';}
+function tiles(){const h=hist(),S=sess(),days=new Set(h.map(x=>new Date(x.ts).toDateString())),c=h.filter(x=>x.status==='correct').length,p=h.filter(x=>x.status==='partial').length;
+ return '<div class="h85-t"><div><b>'+h.length+'</b><span>JAWAB SAVE</span></div><div><b>'+(h.length?Math.round((c+p*.5)/h.length*100)+'%':'—')+'</b><span>SAHI</span></div><div><b>'+days.size+'</b><span>ACTIVE DIN</span></div><div><b>'+S.length+'</b><span>ROUNDS</span></div></div>';}
+function tabS(){const S=sess();if(!S.length)return empty('📝','Abhi koi round poora nahi hua','Jab tum ek chapter, Daily 10 ya test poora karoge, uska marks aur poora review yahan save hoga.','▶ Practice shuru karo','practice');
+ return S.slice(0,60).map(r=>{const s=score(r),cl=s.pc>=70?'ok':s.pc>=40?'pt':'bad';return '<div class="h85-s"><div class="h85-sh"><div><b>'+E(r.title||'Practice')+'</b><small>'+E(dayLabel(r.ts))+' · '+E(hm(r.ts))+'</small></div><span class="h85-b '+cl+'">'+s.got+'/'+s.tot+' · '+s.pc+'%</span></div><div class="h85-sc"><span>✅ '+s.ok+'</span><span>❌ '+s.bad+'</span><span>⏭ '+s.sk+'</span><button data-rv="'+E(r.id)+'">📖 Review</button></div></div>';}).join('')+(S.length>60?'<div class="h85-n">Sirf latest 60 rounds dikh rahe hain.</div>':'');}
+function tabA(){let h=hist();if(!h.length)return empty('✍️','Abhi koi history nahi hai','Aaj se jo bhi sawal solve karoge wo yahan save honge. Practice shuru karo aur wapas aao.','▶ Practice shuru karo','practice');
+ h=h.slice().reverse();const f=h.filter(x=>(FS==='all'||x.subject===FS)&&(FT==='all'||x.status===FT));
+ const chips='<div class="h85-f">'+[['all','Sab']].concat(Object.keys(SUB).map(k=>[k,SUB[k][1]+' '+SUB[k][0]])).map(x=>'<button data-fs="'+x[0]+'"'+(FS===x[0]?' class="on"':'')+'>'+x[1]+'</button>').join('')+'</div><div class="h85-f">'+[['all','Sab'],['correct','✅ Sahi'],['incorrect','❌ Galat'],['partial','🟡 Aadha']].map(x=>'<button data-ft="'+x[0]+'"'+(FT===x[0]?' class="on"':'')+'>'+x[1]+'</button>').join('')+'</div>';
+ if(!f.length)return chips+empty('🔎','Is filter mein kuch nahi mila','Filter badal kar dekho.','','');
+ let out='',last='';f.slice(0,SHOW).forEach(x=>{const d=dayLabel(x.ts);if(d!==last){out+='<div class="h85-d">'+E(d)+'</div>';last=d;}const st=ST[x.status]||['•','—',''],sb=SUB[x.subject]||['Practice','📚'];
+  out+='<div class="h85-r"><i>'+sb[1]+'</i><div><b>'+E(sb[0])+' · '+E(x.chapter||x.title||'Practice')+'</b><small>Q'+(Number(x.number)||'—')+' · '+E(x.mode||'Practice')+' · '+E(hm(x.ts))+'</small></div><span class="h85-b '+st[2]+'">'+st[0]+' '+st[1]+'</span></div>';});
+ return chips+out+(f.length>SHOW?'<button class="secondary" data-more="1" style="width:100%;margin-top:10px">Aur dikhao ('+(f.length-SHOW)+' baaki)</button>':'')+'<button class="secondary" data-clr="1" style="width:100%;margin-top:14px">🗑️ Sawalon ki history clear karo</button>';}
+function tabW(){const D=J('wr80_done',{}),G=J('wr80_gr',{}),days=[...new Set(Object.keys(D).concat(Object.keys(G)))].sort().reverse();if(!days.length)return empty('✍️','Abhi koi writing practice nahi hui','Roz ke likhne wale sawal karoge to yahan din-wise record milega.','✍️ Answer Writing kholo','writing');
+ const nm={maths:'Maths',science:'Science',sst:'SST',english:'English'};
+ return days.slice(0,30).map(k=>{const d=D[k]||{},parts=Object.keys(d).filter(s=>d[s]&&d[s].length).map(s=>(nm[s]||s)+' '+d[s].length),g=G[k]||0,lab=(()=>{try{return dayLabel(new Date(k+'T12:00:00'));}catch(e){return k;}})();
+  return '<div class="h85-s"><div class="h85-sh"><div><b>'+E(lab)+'</b><small>'+E(k)+'</small></div><span class="h85-b ok">✍️ '+(Object.values(d).reduce((s,a)=>s+a.length,0)+g)+'</span></div><div class="h85-sc"><span>'+E(parts.join(' · ')||'—')+'</span>'+(g?'<span>🧩 Grammar '+g+'</span>':'')+'</div></div>';}).join('');}
+function render(){const v=view();hideAllScreens();v.classList.remove('hidden');
+ v.innerHTML='<button class="back" onclick="showDashboard()">← Home</button><div class="wr-hd"><div class="nu-label">TUMHARA RECORD</div><h2>📚 History</h2><div class="wr-sub">Kya kiya, kitna sahi hua, aur review ek jagah</div></div>'+tiles()+
+ '<div class="h85-tabs"><button data-t="s"'+(TAB==='s'?' class="on"':'')+'>📝 Rounds</button><button data-t="a"'+(TAB==='a'?' class="on"':'')+'>🧾 Jawab</button><button data-t="w"'+(TAB==='w'?' class="on"':'')+'>✍️ Writing</button></div><div id="h85b">'+({s:tabS,a:tabA,w:tabW}[TAB])()+'</div>';
+ v.onclick=e=>{const b=e.target.closest('button');if(!b)return;
+  if(b.dataset.t){TAB=b.dataset.t;SHOW=40;render();}
+  else if(b.dataset.fs){FS=b.dataset.fs;SHOW=40;render();}
+  else if(b.dataset.ft){FT=b.dataset.ft;SHOW=40;render();}
+  else if(b.dataset.more){SHOW+=40;render();}
+  else if(b.dataset.rv){try{RV41.open(b.dataset.rv);}catch(x){tst('Review khul nahi paya');}}
+  else if(b.dataset.clr){if(!confirm('Sawalon ki history clear karni hai? (Rounds ka review nahi hatega)'))return;try{localStorage.removeItem(HK);}catch(x){}tst('History clear ho gayi');render();}
+  else if(b.dataset.go==='practice'){showDashboard();setTimeout(()=>{const s=$('subjectList');if(s)s.scrollIntoView({behavior:'smooth'});},300);}
+  else if(b.dataset.go==='writing'){try{WR80.open();}catch(x){showDashboard();}}};
+ window.scrollTo(0,0);}
+function open(){TAB=sess().length?'s':(hist().length?'a':'s');FS=FT='all';SHOW=40;render();if(!sess().length&&!hist().length)tst('Abhi koi history nahi hai. Practice shuru karo!');}
+window.HIST85={open:open};window.showPracticeHistory=open;
+/* home quick-row mein History button */
+setInterval(()=>{try{const q=document.getElementById('qs38');if(q&&!$('hq85')){const after=$('wrq80')||q.querySelector('.big');if(after){const b=document.createElement('button');b.className='big';b.id='hq85';b.onclick=open;b.innerHTML='<i>📚</i><span><b>History</b><small>Kya kiya · kitna sahi hua · review</small></span>';after.after(b);}}}catch(e){}},1500);
+})();
+</script>
+
 </body>
 </html>
-<!--APPBUILD:84-->
+<!--APPBUILD:85-->
