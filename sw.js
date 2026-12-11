@@ -1,5 +1,5 @@
 let OSOK=false;try{importScripts('https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.sw.js');OSOK=true;}catch(e){}
-const C='adhyayan-v86',PL='adhyayan-pushlog',MT='adhyayan-meta';
+const C='adhyayan-v87',PL='adhyayan-pushlog',MT='adhyayan-meta';
 const PRE=['manifest.json','icon-192.png','icon-512.png','notes.json','notice.json'];
 const DOC=()=>new Request(new URL('index.html',self.registration.scope).href);
 const etagOf=r=>r.headers.get('etag')||r.headers.get('last-modified')||r.headers.get('content-length')||'';
